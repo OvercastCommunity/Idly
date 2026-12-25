@@ -12,7 +12,7 @@
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.bukkit.main>tc.oc.occ.idly.Idly</project.bukkit.main>
-        <project.paper.api>1.21.11</project.paper.api>
+        <project.paper.api>26.3</project.paper.api>
         <project.author>applenick</project.author>
     </properties>
 
@@ -39,7 +39,7 @@
         <dependency>
             <groupId>dev.pgm.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>1.8_1.21.11-SNAPSHOT</version>
+            <version>1.8_26.3-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
 
@@ -74,7 +74,7 @@
         <dependency>
             <groupId>org.jspecify</groupId>
             <artifactId>jspecify</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.1</version>
         </dependency>
 
     </dependencies>
